@@ -29,9 +29,9 @@ export default function TermsPage() {
         <div>
           <h2>1. What LearnAI is</h2>
           <p>
-            LearnAI is a short course that teaches you to use everyday AI tools for work. Level 1 is free. Later levels
-            need LearnAI Pro. New levels and lessons are added in app updates; the app describes which levels are ready
-            and which are still coming.
+            LearnAI is a short course that teaches you to use everyday AI tools for work. Level 1 is free. Levels 2 to 7
+            and the certificate of completion need LearnAI Pro. The certificate shows that you finished the lessons in
+            the app; it is not an accredited qualification.
           </p>
         </div>
 
@@ -57,6 +57,29 @@ export default function TermsPage() {
             <li>
               Refunds are handled by Apple or Google under their refund policies. Use “Restore purchases” in the app to
               get Pro back on a new or reset device.
+            </li>
+          </ul>
+        </div>
+
+        <div>
+          <h2>2a. The 1:1 AI audit</h2>
+          <ul>
+            <li>
+              The audit is a one-time purchase, available after you finish the course. It is a video call with me on
+              Google Meet, usually about 30 minutes, about how you work and where AI or automation could help.
+            </li>
+            <li>
+              After buying, you email me to pick a time. Calls are in English. If you need to move the call, email me
+              before it starts.
+            </li>
+            <li>
+              The suggestions are my honest opinion based on what I know about today’s AI tools. They are not
+              professional legal, financial, tax or security advice, and results depend on your work and the tools you
+              can use.
+            </li>
+            <li>
+              Payment and refunds are handled by Apple or Google. If we can’t find a time that works, I’ll help you
+              request a refund from them.
             </li>
           </ul>
         </div>

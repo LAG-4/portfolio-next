@@ -22,7 +22,10 @@ export default function PrivacyPolicyPage() {
           <h2>1. What stays on your device</h2>
           <p>Everything you enter or earn in the app is saved only on your device:</p>
           <ul>
-            <li>the first name you type in, your job role, the tasks and goals you pick, and your AI plan;</li>
+            <li>
+              the name you type in, your job role, the tasks and goals you pick, and your AI plan. Your name is also
+              printed on your certificate, which is made on your phone and shared only if you choose to;
+            </li>
             <li>your lesson progress, streak, XP and the time-saved estimate.</li>
           </ul>
           <p>
@@ -43,7 +46,23 @@ export default function PrivacyPolicyPage() {
             </a>
             . RevenueCat receives a random ID created by the app (not your name or email), your purchase and
             subscription status from Apple or Google, your device type, operating system, app version, country and IP
-            address. It uses this only to manage subscriptions for LearnAI.
+            address. It uses this only to manage subscriptions for LearnAI. The 1:1 AI audit is a one-time purchase
+            handled the same way.
+          </p>
+        </div>
+
+        <div>
+          <h2>2a. The 1:1 AI audit</h2>
+          <p>
+            If you buy the audit, you book it by sending me an email from your own email app. The app fills in a
+            draft for you to edit; nothing is sent until you press send. I receive what you choose to write (usually
+            your name, email address, your job, the tasks you want help with and times that suit you) plus the random
+            purchase ID, so I can confirm the purchase. The call happens on Google Meet, under{" "}
+            <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">
+              Google’s privacy policy
+            </a>
+            . I don’t record calls. I use these details only to arrange and run your session and to follow up on it,
+            and I delete the emails within 12 months of the call, or sooner if you ask.
           </p>
         </div>
 
