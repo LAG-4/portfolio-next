@@ -1,193 +1,116 @@
-export const metadata = { title: "LearnAI privacy policy" };
+export const metadata = {
+  title: "LearnAI privacy policy",
+  description: "How the LearnAI: AI Course for Work app handles your data.",
+};
+
 export default function PrivacyPolicyPage() {
   return (
     <article>
       <header className="page-heading">
         <span className="eyebrow">LearnAI</span>
         <h1>Privacy policy.</h1>
-        <p>Last updated January 6, 2026</p>
+        <p>Last updated December 5, 2026</p>
       </header>
       <div className="prose">
         <p>
-          I built the LearnAI app as a Free app. This SERVICE is provided at no
-          cost and is intended for use test.
-        </p>
-
-        <p>
-          This page is used to inform visitors regarding our policies with the
-          collection, use, and disclosure of Personal Information if anyone
-          decided to use our Service.
-        </p>
-
-        <p>
-          If you choose to use our Service, then you agree to the collection and
-          use of information in relation to this policy. The Personal
-          Information that we collect is used for providing and improving the
-          Service. We will not use or share your information with anyone except
-          as described in this Privacy Policy.
+          This policy covers the mobile app <strong>LearnAI: AI Course for Work</strong> (“LearnAI”, “the app”) on
+          iPhone, iPad and Android, made by Aryan Gupta (“I”, “me”). The short version: there are no accounts, no ads
+          and no analytics. Your learning progress stays on your phone.
         </p>
 
         <div>
-          <h2>1. Information Collection and Use</h2>
-          <p>
-            For a better experience, while using our Service, the app utilizes
-            third-party services that collect information used to identify you
-            and analyze app usage. This includes:
-          </p>
+          <h2>1. What stays on your device</h2>
+          <p>Everything you enter or earn in the app is saved only on your device:</p>
           <ul>
-            <li>
-              <span>
-                <strong>Approximate Location:</strong> Derived from IP addresses
-                to understand regional usage patterns.
-              </span>
-            </li>
-            <li>
-              <span>
-                <strong>App Activity:</strong> Tracking interactions such as
-                screens viewed and buttons clicked.
-              </span>
-            </li>
-            <li>
-              <span>
-                <strong>Diagnostics:</strong> Collection of error logs and
-                performance data to improve stability.
-              </span>
-            </li>
-            <li>
-              <span>
-                <strong>Device IDs:</strong> Unique identifiers used to
-                distinguish users and sessions.
-              </span>
-            </li>
+            <li>the first name you type in, your job role, the tasks and goals you pick, and your AI plan;</li>
+            <li>your lesson progress, streak, XP and the time-saved estimate.</li>
           </ul>
           <p>
-            Links to the privacy policy of third-party service providers used by
-            the app:
+            I can’t see this information and it is never sent to me. Deleting the app deletes it. The prompts you try
+            during missions are typed into other AI apps (such as ChatGPT or Gemini), not into LearnAI; those apps have
+            their own privacy policies.
           </p>
+        </div>
+
+        <div>
+          <h2>2. Purchases</h2>
+          <p>
+            LearnAI Pro is a subscription sold through the Apple App Store or Google Play. Apple or Google take the
+            payment; I never see your card or bank details. To check whether you have Pro and to restore purchases, the
+            app uses{" "}
+            <a href="https://www.revenuecat.com/privacy" target="_blank" rel="noopener noreferrer">
+              RevenueCat
+            </a>
+            . RevenueCat receives a random ID created by the app (not your name or email), your purchase and
+            subscription status from Apple or Google, your device type, operating system, app version, country and IP
+            address. It uses this only to manage subscriptions for LearnAI.
+          </p>
+        </div>
+
+        <div>
+          <h2>3. The Discover tab</h2>
+          <p>
+            To show new tools and tips, the app downloads them from LearnAI’s server, hosted on{" "}
+            <a href="https://www.netlify.com/privacy/" target="_blank" rel="noopener noreferrer">
+              Netlify
+            </a>
+            . Like any website, the server sees your IP address and basic request details (time, app version) in
+            short-lived logs. Nothing in the request identifies you, and it is not linked to your progress.
+          </p>
+        </div>
+
+        <div>
+          <h2>4. What LearnAI does not do</h2>
           <ul>
-            <li>
-              <a
-                href="https://www.google.com/policies/privacy/"
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                - Google Play Services [External]
-              </a>
-            </li>
-            <li>
-              <a
-                href="https://firebase.google.com/policies/analytics"
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                - Google Analytics for Firebase [External]
-              </a>
-            </li>
+            <li>No sign-up or account.</li>
+            <li>No advertising and no ad tracking.</li>
+            <li>No analytics or crash-reporting tools.</li>
+            <li>No selling or sharing of personal data.</li>
+            <li>No access to your contacts, photos, camera, microphone or location.</li>
           </ul>
-        </div>
-
-        <div>
-          <h2>2. Data Deletion Request</h2>
           <p>
-            We provide a way for users to request that their collected data is
-            deleted. Since the app does not use accounts, this data is primarily
-            linked to your device ID. If you wish to request the deletion of
-            your analytics data, please contact us at:
-          </p>
-          <div>
-            <a href="mailto:aryan@lagaryan.click">aryan@lagaryan.click</a>
-          </div>
-        </div>
-
-        <div>
-          <h2>3. Log Data</h2>
-          <p>
-            We want to inform you that whenever you use our Service, in a case
-            of an error in the app we collect data and information (through
-            third-party products) on your phone called Log Data. This Log Data
-            may include information such as your device Internet Protocol (“IP”)
-            address, device name, operating system version, the configuration of
-            the app when utilizing our Service, the time and date of your use of
-            the Service, and other statistics.
+            If any of this changes (for example, adding crash reports), this page will be updated before the app
+            update ships.
           </p>
         </div>
 
         <div>
-          <h2>4. Cookies</h2>
+          <h2>5. Links to other apps and websites</h2>
           <p>
-            Cookies are files with a small amount of data that are commonly used
-            as anonymous unique identifiers. These are sent to your browser from
-            the websites that you visit and are stored on your device’s internal
-            memory.
-          </p>
-          <p>
-            This Service does not use these “cookies” explicitly. However, the
-            app may use third-party code and libraries that use “cookies” to
-            collect information and improve their services. You have the option
-            to either accept or refuse these cookies and know when a cookie is
-            being sent to your device.
+            Lessons and the Discover tab link to AI apps and websites run by other companies. When you open one, its own
+            privacy policy applies.
           </p>
         </div>
 
         <div>
-          <h2>5. Service Providers</h2>
+          <h2>6. Children</h2>
           <p>
-            We may employ third-party companies and individuals to facilitate
-            our Service, perform service-related tasks, or assist us in
-            analyzing how our Service is used. These third parties have access
-            to the information mentioned above only to perform these tasks on
-            our behalf and are obligated not to disclose or use it for any other
-            purpose.
+            LearnAI is made for adults learning to use AI at work. It is not directed at children under 13, and I do
+            not knowingly collect personal data from children.
           </p>
         </div>
 
         <div>
-          <h2>6. Security</h2>
+          <h2>7. Your choices and rights</h2>
           <p>
-            We value your trust in providing us your information, thus we are
-            striving to use commercially acceptable means of protecting it. But
-            remember that no method of transmission over the internet, or method
-            of electronic storage is 100% secure and reliable, and we cannot
-            guarantee its absolute security.
+            You can delete your progress at any time by deleting the app. You can cancel a subscription in your Apple
+            ID or Google Play settings. Depending on where you live (for example under India’s DPDP Act, the GDPR, or
+            US state laws), you may have rights to access or delete data held about you. For the purchase data held by
+            RevenueCat, email me and I will arrange its deletion.
           </p>
         </div>
 
         <div>
-          <h2>7. Links to Other Sites</h2>
+          <h2>8. Changes</h2>
           <p>
-            This Service may contain links to other sites. If you click on a
-            third-party link, you will be directed to that site. Note that these
-            external sites are not operated by us. Therefore, we strongly advise
-            you to review the Privacy Policy of these websites.
+            If this policy changes, the new version will be posted on this page with a new date. This version is
+            effective from December 5, 2026.
           </p>
         </div>
 
         <div>
-          <h2>8. Children’s Privacy</h2>
-          <p>
-            These Services do not address anyone under the age of 13. We do not
-            knowingly collect personally identifiable information from children
-            under 13.
-          </p>
-        </div>
-
-        <div>
-          <h2>9. Changes to This Privacy Policy</h2>
-          <p>
-            We may update our Privacy Policy from time to time. Thus, you are
-            advised to review this page periodically for any changes. We will
-            notify you of any changes by posting the new Privacy Policy on this
-            page.
-          </p>
-          <p>This policy is effective as of 2026-01-06.</p>
-        </div>
-
-        <div>
-          <h2>10. Contact Us</h2>
-          <p>
-            If you have any questions or suggestions about our Privacy Policy,
-            do not hesitate to contact us at:
-          </p>
+          <h2>9. Contact</h2>
+          <p>Questions or requests about privacy:</p>
           <div>
             <a href="mailto:aryan@lagaryan.click">aryan@lagaryan.click</a>
           </div>
