@@ -65,8 +65,9 @@ export default function TermsPage() {
           <h2>2a. The 1:1 AI audit</h2>
           <ul>
             <li>
-              The audit is a one-time purchase, available after you finish the course. It is a video call with me on
-              Google Meet, usually about 30 minutes, about how you work and where AI or automation could help.
+              The audit is a one-time purchase. You can book it any time, but it works best after you finish the
+              course. It is a video call with me on Google Meet, usually about 30 minutes, about how you work and where
+              AI or automation could help.
             </li>
             <li>
               After buying, you email me to pick a time. Calls are in English. If you need to move the call, email me
