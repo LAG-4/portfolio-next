@@ -9,13 +9,14 @@ export default function PrivacyPolicyPage() {
       <header className="page-heading">
         <span className="eyebrow">LearnAI</span>
         <h1>Privacy policy.</h1>
-        <p>Last updated December 5, 2026</p>
+          <p>Last updated December 6, 2026</p>
       </header>
       <div className="prose">
         <p>
           This policy covers the mobile app <strong>LearnAI: AI Course for Work</strong> (“LearnAI”, “the app”) on
           iPhone, iPad and Android, made by Aryan Gupta (“I”, “me”). The short version: there are no accounts, no ads
-          and no analytics. Your learning progress stays on your phone.
+          or ad tracking. Your learning progress stays on your phone. RevenueCat handles purchase verification and
+          purchase analytics.
         </p>
 
         <div>
@@ -29,9 +30,9 @@ export default function PrivacyPolicyPage() {
             <li>your lesson progress, streak, XP and the time-saved estimate.</li>
           </ul>
           <p>
-            I can’t see this information and it is never sent to me. Deleting the app deletes it. The prompts you try
-            during missions are typed into other AI apps (such as ChatGPT or Gemini), not into LearnAI; those apps have
-            their own privacy policies.
+            The app keeps this information on your device. If you send an audit booking email, the draft can include
+            your name and job. Deleting the app deletes the local data. The prompts you try during missions go to the
+            AI apps you choose, each of which has its own privacy policy.
           </p>
         </div>
 
@@ -46,8 +47,8 @@ export default function PrivacyPolicyPage() {
             </a>
             . RevenueCat receives a random ID created by the app (not your name or email), your purchase and
             subscription status from Apple or Google, your device type, operating system, app version, country and IP
-            address. It uses this only to manage subscriptions for LearnAI. The 1:1 AI audit is a one-time purchase
-            handled the same way.
+            address. LearnAI uses RevenueCat to verify purchases, manage access, restore subscriptions and understand
+            purchase activity through RevenueCat’s reporting. RevenueCat also handles the one-time audit purchase.
           </p>
         </div>
 
@@ -56,8 +57,9 @@ export default function PrivacyPolicyPage() {
           <p>
             If you buy the audit, you book it by sending me an email from your own email app. The app fills in a
             draft for you to edit; nothing is sent until you press send. I receive what you choose to write (usually
-            your name, email address, your job, the tasks you want help with and times that suit you) plus the random
-            purchase ID, so I can confirm the purchase. The call happens on Google Meet, under{" "}
+            your name, email address, your job, the tasks you want help with and times that suit you) plus your
+            RevenueCat reference. I use that reference to verify the purchase associated with your email. The call
+            happens on Google Meet, under{" "}
             <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">
               Google’s privacy policy
             </a>
@@ -83,7 +85,7 @@ export default function PrivacyPolicyPage() {
           <ul>
             <li>No sign-up or account.</li>
             <li>No advertising and no ad tracking.</li>
-            <li>No analytics or crash-reporting tools.</li>
+            <li>No lesson-usage analytics or crash-reporting tools.</li>
             <li>No selling or sharing of personal data.</li>
             <li>No access to your contacts, photos, camera, microphone or location.</li>
           </ul>
@@ -123,7 +125,7 @@ export default function PrivacyPolicyPage() {
           <h2>8. Changes</h2>
           <p>
             If this policy changes, the new version will be posted on this page with a new date. This version is
-            effective from December 5, 2026.
+            effective from December 6, 2026.
           </p>
         </div>
 
