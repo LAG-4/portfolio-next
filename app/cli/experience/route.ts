@@ -3,16 +3,14 @@ import { ansi, drawBox, terminalLinesResponse } from '@/lib/ansi';
 export const dynamic = 'force-static';
 
 export async function GET() {
-  const { bold, reset, secondary, dim, white, primary, success } = ansi;
+  const { bold, reset, secondary, dim, white, primary } = ansi;
 
   const expLines = [
-    `${bold}${white}- Systems Engineer, IKEA Account @ Infosys${reset}`,
-    `  ${dim}Duration: Feb 2026 - Present | Location: India${reset}`,
-    `  - Monitor Grafana and Splunk dashboards for IKEA systems.`,
-    `  - Cover web, app, and in-store service dashboards.`,
-    `  - Raise tickets for detected issues or service downtime.`,
-    `  - Report incidents to the responsible teams.`,
-    ``,
+    "Systems Engineer at Infosys · Feb 2026 - present",
+    "  Completed mainframe training and joined IKEA in August 2026.",
+    "  Monitor web, app and in-store systems with Grafana and Splunk.",
+    "  Check jobs in Control-M and escalate incidents via ServiceNow.",
+    "",
     `${bold}${white}- Marketing Head -> COO @ DailywellnessAI${reset}`,
     `  ${dim}Duration: Dec 2024 - Feb 2025 | Location: Hybrid${reset}`,
     `  - Managed Agile Scrum sprints coordinating design & code pipelines.`,
@@ -21,13 +19,12 @@ export async function GET() {
     ``,
     `${bold}${white}- Flutter Development Intern @ Persist Ventures${reset}`,
     `  ${dim}Duration: May 2024 - July 2024 | Location: Remote${reset}`,
-    `  - Programmed highly responsive cross-platform workflows in Dart.`,
-    `  - Integrated Django APIs, reducing latency by ${bold}${success}30%${reset} via state caches.`,
-    `  - Designed Figma UX flows and built them to pixel-perfection.`
+    "  Built Flutter screens for NeighborGood and integrated Django APIs.",
+    "  Worked with designers and developers on the companion website.",
   ];
 
   const content = [
-    drawBox('PROFESSIONAL INDUSTRIAL EXPERIENCE', expLines, 75, secondary),
+    drawBox('WORK EXPERIENCE', expLines, 75, secondary),
     '',
     `${dim}Backups, certificates, and academic transcripts available upon request.${reset}`
   ].join('\n').split('\n');

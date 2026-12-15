@@ -10,11 +10,23 @@ export default function AboutPage() {
         <span className="eyebrow">A little more about me</span>
         <h1>Hi again.</h1>
         <p>
-          I’m Aryan, a developer and systems engineer in Hyderabad. I enjoy
-          building useful software, figuring out how systems work, and
-          occasionally making a video out of it all.
+          I’m Aryan, a software engineer in Hyderabad. I build mobile apps
+          with a friend and work on tools that make AI agents easier to use.
+          I’m open to joining a startup in Hyderabad or working remotely.
         </p>
       </header>
+      <section className="home-section" id="open-source">
+        <SectionHeading title="Open source" />
+        <div className="prose">
+          <p>
+            I maintain <Link href="/projects/doer">Doer</Link>, a fork of T3 Code.
+            I also contributed two merged changes to OpenCode. I fixed the{" "}
+            <a href="https://github.com/anomalyco/opencode/pull/10078">theme settings link</a>
+            {" "}and corrected the{" "}
+            <a href="https://github.com/anomalyco/opencode/pull/8703">documentation</a>.
+          </p>
+        </div>
+      </section>
       <section className="home-section" id="experience">
         <SectionHeading title="Where I’ve worked" />
         <Experience />
@@ -22,9 +34,10 @@ export default function AboutPage() {
       <section className="home-section" id="skills">
         <SectionHeading title="Tools I reach for" />
         <p className="tools-copy">
-          TypeScript, React & Next.js for the web. Flutter & Dart for mobile.
-          Python for AI and automation. Firebase, AWS, Linux, and a homelab for
-          everything in between.
+          I use TypeScript, React, Next.js and Node.js for web apps, Flutter
+          and Dart for mobile, and Python, SQL and LangChain for AI projects.
+          I use Firebase and Convex for app data, GitHub Actions for tests
+          and Docker on my Linux homelab.
         </p>
       </section>
       <section className="home-section" id="education">
@@ -32,7 +45,7 @@ export default function AboutPage() {
         <div className="prose">
           <p>
             B.Tech in Computer Science from Vellore Institute of Technology,
-            2021–2025. GPA: 8.18/10.
+            2021–2025.
           </p>
           <p>
             Our team won <strong>Smart India Hackathon 2023</strong> with{" "}
@@ -59,10 +72,10 @@ export default function AboutPage() {
         <SectionHeading title="More of a terminal person?" />
         <p>There’s a version of this portfolio for that, too.</p>
         <CopyCommand />
-        <a className="quiet-link" href="/cli">
+        <Link className="quiet-link" href="/cli" prefetch={false}>
           View the CLI output
           <ArrowUpRight size={13} />
-        </a>
+        </Link>
       </section>
     </>
   );

@@ -30,11 +30,27 @@ export interface PersonalNotes {
 }
 
 export const personalNotes: PersonalNotes = {
-  updated: "2026-10-25",
+  updated: "2026-12-16",
   building: [
     {
       name: "Doer",
-      note: "The project I’m building right now. More to share as it takes shape.",
+      note: "Making it easier to work with AI agents on local files. I’ve been working on automatic setup and support for both OpenCode APIs.",
+      url: "/projects/doer",
+    },
+    {
+      name: "LiftMaxx",
+      note: "Testing a workout planner that adjusts your next session based on the sets you log.",
+      url: "/projects/liftmaxx",
+    },
+    {
+      name: "LearnAI",
+      note: "Expanding the course with offline audio, quizzes and prompts to try at work.",
+      url: "/projects/learnai",
+    },
+    {
+      name: "Littlewish",
+      note: "Making the mobile card editor faster when you’re working with photos.",
+      url: "/projects/littlewish",
     },
   ],
   goalsYear: 2026,

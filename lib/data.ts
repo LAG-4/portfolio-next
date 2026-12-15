@@ -10,35 +10,75 @@ export interface Project {
     recognition?: string;
     impactFocus?: string;
     liveLink?: string;
+    liveLabel?: string;
+    appStore?: string;
     githubLink?: string;
 }
 
 /** Canonical portfolio project list ordered by current relevance. */
 export const projectsData: Project[] = [
     {
+        id: "doer",
+        title: "Doer",
+        tagline: "AI agents for everyday files.",
+        impactFocus: "A desktop app for working with AI agents without setting up Git or opening a terminal.",
+        description: "I forked T3 Code to see how much setup I could remove for someone who just wants help with a folder of files. Doer lets you start a chat right away, choose a folder when you need one, and use OpenCode without installing it yourself.",
+        metrics: [
+            "Added automatic installation on macOS and Windows, including a fallback when npm is missing.",
+            "Built an adapter that detects the running OpenCode version and selects the v1 or v2 API.",
+            "Added regression tests for startup, API routing and file editing permissions.",
+        ],
+        techStack: ["TypeScript", "Node.js", "React", "OpenCode"],
+        recognition: "Independent fork of T3 Code",
+        liveLink: "https://github.com/LAG-4/doer/releases",
+        liveLabel: "Releases",
+        githubLink: "https://github.com/LAG-4/doer",
+    },
+    {
         id: "learnai",
         title: "LearnAI",
-        tagline: "Live on Play Store - Try Now! | Master AI Concepts & Stay Updated",
-        description:
-            "LearnAI is a Flutter application designed to demystify Artificial Intelligence for general users. It combines a structured, offline-capable learning curriculum with a real-time feed of industry updates. Features include an interactive onboarding experience, daily AI tips, level-based progression with gamification, and a real-time AI Updates feed powered by Firebase Firestore. The app makes AI learning accessible to everyone without requiring a technical background.",
+        tagline: "Short, practical lessons on using AI.",
+        impactFocus: "An AI course for people who want to use these tools at work and at home. Available on iOS and Android.",
+        description: "I built LearnAI around tasks like drafting an email, preparing for an interview and checking a model’s answer. Each lesson gives you something to try. You can listen offline, check what you remember and come back to your progress.",
         metrics: [
-            "Structured Learning Path with Level Progression",
-            "Real-time AI Industry Updates via Firestore",
-            "Offline-capable Learning Content",
-            "Gamified Topic Unlocking System",
-            "Deployed on Google Play Store",
+            "Published on the App Store and Google Play, with 100+ downloads on Google Play.",
+            "Expanded the course from 12 to 20 lessons with audio and short quizzes.",
+            "Built a library of 32 reusable prompts and a Firestore feed for AI updates.",
         ],
-        techStack: [
-            "Flutter",
-            "Dart",
-            "Firebase Firestore",
-            "Riverpod",
-            "Shared Preferences",
-            "Google Fonts",
-            "URL Launcher",
-        ],
-        impactFocus: "Making AI education accessible to everyone through bite-sized lessons and real-time industry updates.",
+        techStack: ["Flutter", "Riverpod", "Firebase", "Dart", "Firestore"],
+        appStore: "https://apps.apple.com/in/app/id6843052353",
         liveLink: "https://play.google.com/store/apps/details?id=com.lagaryan.learnai",
+        liveLabel: "Google Play",
+    },
+    {
+        id: "littlewish",
+        title: "Littlewish",
+        tagline: "Cards and invitations that open in a browser.",
+        impactFocus: "Make a card or invitation on your phone and share it with a link or QR code. Guests can RSVP without installing an app.",
+        description: "The editor and the website share a template catalog. I bundled the catalog with the Flutter app so people can browse designs and start editing offline. Once published, the same invitation opens in a browser on any device.",
+        metrics: [
+            "Connected the mobile editor and website to a shared Next.js and Convex backend.",
+            "Added in-app publishing passes and Polar checkout on the web.",
+            "Kept photo data out of routine text autosaves so typing doesn’t resend images.",
+        ],
+        techStack: ["Flutter", "Next.js", "Convex", "TypeScript", "Polar"],
+        appStore: "https://apps.apple.com/in/app/id6842538727",
+        liveLink: "https://littlewish.online",
+    },
+    {
+        id: "liftmaxx",
+        title: "LiftMaxx",
+        tagline: "Workouts built around your gym.",
+        impactFocus: "A workout planner that adapts to your equipment, training goals and previous sets. In beta on iOS and Android.",
+        description: "Choose the equipment you have, how often you lift and how long you want to spend in the gym. LiftMaxx builds a routine and uses the sets you log to adjust your weight and rep targets for the next session.",
+        metrics: [
+            "Generated four-week plans for two to six sessions a week.",
+            "Added warm-up sets, progression targets and subscription management.",
+            "Distributed beta builds through TestFlight and Google Play internal testing.",
+        ],
+        techStack: ["Flutter", "Dart", "In-app purchases"],
+        recognition: "Beta",
+        liveLink: "https://liftmaxx.lagaryan.click",
     },
     {
         id: "hyd-cafe-finder",
@@ -62,7 +102,6 @@ export const projectsData: Project[] = [
         ],
         impactFocus: "Helping remote workers and foodies find the perfect venue with data-backed insights and real-time savings.",
         liveLink: "https://cafefinder-hyd.vercel.app/",
-        githubLink: "https://github.com/LAG-4/cafefinder.git",
     },
     {
         id: "quantum-finance-screener",
@@ -131,37 +170,19 @@ export const projectsData: Project[] = [
             "SQLAlchemy",
             "Asyncio",
         ],
-        impactFocus: "Unifying diverse AI capabilities into a single, accessible interface for finance, data, and personal guidance.",
+        impactFocus: "Ask questions about a SQL database in plain English or use a separate agent to fetch live stock data.",
         liveLink: "https://multipurpose-ai.streamlit.app/",
         githubLink: "https://github.com/LAG-4/chat-sql.git",
     },
     {
         id: "shesafe",
         title: "SheSafe",
-        tagline: "Safety Through Technology - Campus Security Reimagined",
-        description:
-            "SheSafe is a specialized safety application designed to enhance the security and well-being of female students and faculty on college campuses. It integrates advanced technologies like Firebase, IoT wearables, AI-based gender/emotion detection from CCTV, and Aadhaar API for robust security features, real-time tracking, secure chat, and automated emergency response mechanisms.",
-        metrics: [
-            "5K+ Users Engaged",
-            "100% Authentication Accuracy (via Aadhaar)",
-            "Real-time Location Tracking",
-            "AI-Powered Anomaly Detection",
-            "IoT Wearable Integration",
-        ],
-        techStack: [
-            "Flutter",
-            "Dart",
-            "Firebase",
-            "Python",
-            "Aadhaar API",
-            "Arduino",
-            "TensorFlow",
-            "Keras",
-            "Google Maps API",
-        ],
-        recognition: "Smart India Hackathon Winner",
-        impactFocus: "Enhancing campus safety for women through integrated technology and proactive alerts.",
-        liveLink: "#",
+        tagline: "Campus safety alerts from a wearable.",
+        description: "Our team built SheSafe for Smart India Hackathon 2023. We connected an IoT wearable to a Flutter app so students could trigger an emergency alert and share their location with campus responders.",
+        metrics: ["Real-time alerts and location sharing", "In-app chatbot", "IoT wearable integration"],
+        techStack: ["Flutter", "Firebase", "Arduino", "Dart", "Google Maps API"],
+        recognition: "National winner · Smart India Hackathon 2023",
+        impactFocus: "A campus safety app that connects wearable alerts with real-time location sharing.",
         githubLink: "https://github.com/LAG-4/sih",
     },
     {

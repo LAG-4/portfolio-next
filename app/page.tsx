@@ -2,29 +2,11 @@ import { Suspense } from "react";
 import { Portrait } from "@/components/portrait";
 import Link from "next/link";
 import { ArrowUpRight } from "lucide-react";
-import { SectionHeading } from "@/components/portfolio-content";
+import { SectionHeading, selectedProjects } from "@/components/portfolio-content";
 import { CopyCommand } from "@/components/copy-command";
 import { GitHubActivity } from "@/components/github-activity";
 
 export const revalidate = 3600;
-
-const projects = [
-  {
-    id: "learnai",
-    name: "LearnAI",
-    description: "AI lessons, in your pocket.",
-  },
-  {
-    id: "nailbar-by-kritika",
-    name: "Nail Bar by Kritika",
-    description: "A website for a local business.",
-  },
-  {
-    id: "shesafe",
-    name: "SheSafe",
-    description: "Campus safety. SIH 2023 winner.",
-  },
-];
 
 export default function HomePage() {
   return (
@@ -36,7 +18,7 @@ export default function HomePage() {
             <h1 id="intro-title">
               Hey, I’m Aryan<span className="accent">.</span>
             </h1>
-            <p className="profile-subtitle">Developer & systems engineer.</p>
+            <p className="profile-subtitle">Software engineer · AI tools & mobile apps</p>
             <span className="location">
               <span />
               Hyderabad, India
@@ -45,9 +27,15 @@ export default function HomePage() {
         </div>
         <div className="intro-copy">
           <p>
-            I build web and mobile apps, tinker with AI, and run a little
-            homelab. Currently at Infosys, working on the IKEA account.
-            Sometimes, I <Link href="/editing">edit videos</Link>.
+            I build AI tools and ship mobile apps. I’m working on{" "}
+            <Link href="/projects/doer">Doer</Link>, a version of T3 Code for
+            people who don’t use Git. I’ve also published LearnAI and Littlewish
+            on the App Store and contributed to{" "}
+            <Link href="/about#open-source">OpenCode</Link>.
+          </p>
+          <p>
+            I’m at Infosys and open to software engineering roles at startups
+            in Hyderabad or remote.
           </p>
         </div>
         <div className="intro-links">
@@ -55,7 +43,7 @@ export default function HomePage() {
             Say hello
             <ArrowUpRight size={14} />
           </a>
-          <a href="/resume.pdf" download="Aryan_Gupta_Resume.pdf">
+          <a href="/resume.pdf?v=20261216" download="Aryan_Gupta_Resume.pdf">
             Résumé
             <ArrowUpRight size={14} />
           </a>
@@ -85,14 +73,14 @@ export default function HomePage() {
           link="View all"
         />
         <div>
-          {projects.map((project) => (
+          {selectedProjects.map((project) => (
             <Link
               key={project.id}
               href={`/projects/${project.id}`}
               className="compact-project"
             >
-              <h3>{project.name}</h3>
-              <p>{project.description}</p>
+              <h3>{project.title}</h3>
+              <p>{project.tagline}</p>
               <ArrowUpRight size={15} aria-hidden="true" />
             </Link>
           ))}
@@ -105,9 +93,9 @@ export default function HomePage() {
       >
         <div className="section-heading">
           <h2 id="home-cli-title">Prefer the terminal?</h2>
-          <a className="quiet-link" href="/cli">
+          <Link className="quiet-link" href="/cli" prefetch={false}>
             View CLI <ArrowUpRight size={13} />
-          </a>
+          </Link>
         </div>
         <CopyCommand />
       </section>

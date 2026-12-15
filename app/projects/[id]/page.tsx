@@ -34,16 +34,19 @@ export default async function ProjectPage({ params }: Props) {
         <h1>{project.title}</h1>
         <p>{project.impactFocus ?? project.tagline}</p>
         <div className="project-actions">
+          {project.appStore && (
+            <a className="text-button primary" href={project.appStore} target="_blank" rel="noopener noreferrer">
+              App Store <ArrowUpRight size={15} />
+            </a>
+          )}
           {hasLiveLink && (
             <a
-              className="text-button primary"
+              className={project.appStore ? "text-button" : "text-button primary"}
               href={project.liveLink}
               target="_blank"
               rel="noopener noreferrer"
             >
-              {project.id === "learnai"
-                ? "Get it on Google Play"
-                : "Visit project"}
+              {project.liveLabel ?? "Visit project"}
               <ArrowUpRight size={15} />
             </a>
           )}

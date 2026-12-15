@@ -1,12 +1,21 @@
 # Aryan Gupta Portfolio
 
-Aryan Gupta is a systems engineer and full-stack developer based in India. At Infosys, he monitors Grafana and Splunk dashboards for IKEA web, app, and in-store systems, raises incident tickets, and reports issues or downtime to the responsible teams. This portfolio documents his experience, skills, shipped projects, awards, and contact options.
+Aryan Gupta builds AI developer tools and mobile apps in Hyderabad, India. He is open to startup engineering roles in Hyderabad or remote. He contributed two merged pull requests to OpenCode and won Smart India Hackathon 2023 with his team’s campus safety app, SheSafe.
+
+He joined Infosys as a Systems Engineer in February 2026. After mainframe training, he joined the IKEA account in August 2026. He monitors services and scheduled jobs using Grafana, Splunk and Control-M and escalates incidents through ServiceNow. He previously worked as a Flutter intern at Persist Ventures and graduated from Vellore Institute of Technology in 2025 with a B.Tech in Computer Science.
 
 ## Primary pages
 
 - [Portfolio](https://www.lagaryan.click/): Experience, skills, selected projects, and contact links.
 - [Terminal portfolio](https://www.lagaryan.click/cli): Plain-text portfolio for terminal clients.
-- [Projects](https://www.lagaryan.click/#projects): Selected shipped work and source links.
+- [Projects](https://www.lagaryan.click/projects): Selected shipped work and source links.
+- [Résumé](https://www.lagaryan.click/resume.pdf)
+- [About](https://www.lagaryan.click/about): Experience, education and OpenCode pull requests.
+- [Doer](https://www.lagaryan.click/projects/doer): T3 Code fork with automatic OpenCode setup and v1/v2 support.
+- [LearnAI](https://www.lagaryan.click/projects/learnai): AI course on iOS and Android with 100+ Google Play downloads.
+- [Littlewish](https://www.lagaryan.click/projects/littlewish): Mobile and web cards, invitations and RSVPs.
+- [LiftMaxx](https://www.lagaryan.click/projects/liftmaxx): Workout planner in beta on iOS and Android.
+- [SheSafe](https://www.lagaryan.click/projects/shesafe): Smart India Hackathon 2023 national winner.
 - [Nail Bar by Kritika](https://www.lagaryan.click/projects/nailbar-by-kritika): Client website, local SEO, and Google Business Profile work for a nail salon and academy in Karnal.
 - [Privacy policy](https://www.lagaryan.click/privacy-policy): Analytics and privacy information.
 

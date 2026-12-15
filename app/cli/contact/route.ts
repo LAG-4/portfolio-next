@@ -12,7 +12,7 @@ export async function GET() {
     `${bold}${white}- LinkedIn:${reset} ${link('linkedin.com/in/aryan-gupta4203', 'https://www.linkedin.com/in/aryan-gupta4203/')}`,
     `${bold}${white}- X/Twitter:${reset} ${link('x.com/lag_aryan', 'https://x.com/lag_aryan')}`,
     ``,
-    `${bold}${white}- Location:${reset} Hyderabad, TS, India`,
+    `${bold}${white}- Location:${reset} Hyderabad, India | Open to remote work`,
     `${bold}${white}- Mobile  :${reset} +91 9267913652`
   ];
 

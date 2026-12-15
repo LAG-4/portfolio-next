@@ -39,14 +39,14 @@ export default async function RecruiterPage({ params }: Props) {
       </header>
       <div className="intro-copy">
         <p>
-          I’m a developer and systems engineer based in Hyderabad. I work at
-          Infosys on the IKEA account, monitoring production systems and
-          coordinating incidents.
+          I build AI tools and mobile apps in Hyderabad. I’ve published
+          LearnAI and Littlewish on the App Store, contributed two merged
+          changes to OpenCode and built Doer on top of T3 Code.
         </p>
         <p>
-          Outside of that, I build web and mobile apps, explore AI, and run a
-          Linux homelab. I’d bring that mix of hands-on development and
-          operational awareness to {company}.
+          I’d love to walk you through how I got Doer working across two
+          versions of OpenCode, or how Littlewish lets guests RSVP without
+          installing an app. I’m open to roles in Hyderabad or remote.
         </p>
       </div>
       <div className="project-actions">
@@ -59,7 +59,7 @@ export default async function RecruiterPage({ params }: Props) {
         </a>
         <a
           className="text-button"
-          href="/resume.pdf"
+          href="/resume.pdf?v=20261216"
           download="Aryan_Gupta_Resume.pdf"
         >
           Download résumé
@@ -84,7 +84,7 @@ export default async function RecruiterPage({ params }: Props) {
           <p>
             <strong>Vellore Institute of Technology</strong>
             <br />
-            B.Tech in Computer Science, 2021–2025 · GPA 8.18/10
+            B.Tech in Computer Science, 2021–2025
           </p>
           <p>
             Coursework in data structures, algorithms, mobile development,
@@ -99,7 +99,7 @@ export default async function RecruiterPage({ params }: Props) {
         <SectionHeading title="My toolkit" />
         <p className="tools-copy">
           React, Next.js, TypeScript, Flutter, Dart, Python, LangChain,
-          Firebase, AWS, Linux, n8n, Git, Grafana, and Splunk.
+          Node.js, SQL, Firebase, Convex, Docker, Linux and GitHub Actions.
         </p>
       </section>
     </>

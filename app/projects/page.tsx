@@ -7,8 +7,8 @@ export default function ProjectsPage() {
         <span className="eyebrow">Selected work & experiments</span>
         <h1>Things I’ve built.</h1>
         <p>
-          Client websites, mobile apps, AI experiments, and a little hardware. A
-          collection of work I’ve learned from.
+          AI tools, independent apps, client websites and hardware experiments.
+          I’ve included the code, store listings and demos where they’re public.
         </p>
       </header>
       <ProjectList />

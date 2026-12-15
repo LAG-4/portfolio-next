@@ -4,11 +4,11 @@ import { ClientLayoutWrapper } from "@/components/client-layout";
 
 export const metadata: Metadata = {
   title: {
-    default: "Aryan Gupta — Developer & Systems Engineer",
+    default: "Aryan Gupta — Software Engineer · AI Tools & Mobile Apps",
     template: "%s — Aryan Gupta",
   },
   description:
-    "Developer and systems engineer in Hyderabad. I build web and mobile apps, experiment with AI, and run a homelab. Currently at Infosys.",
+    "Hyderabad-based software engineer building Doer, LearnAI, Littlewish and LiftMaxx. OpenCode contributor and Smart India Hackathon 2023 national winner.",
 };
 
 export default function RootLayout({

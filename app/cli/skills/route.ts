@@ -6,8 +6,9 @@ export async function GET() {
   const { bold, reset, highlight, dim, white } = ansi;
 
   const skillLines = [
-    `${bold}${white}- Observability :${reset} Grafana dashboards, Splunk logs, service monitoring`,
-    `${bold}${white}- Incident Ops  :${reset} Issue detection, ticketing, reporting, escalation`,
+    "AI tools       OpenCode, Claude Code, Codex, LangChain, Gemini",
+    "Data           SQL, Convex, Firebase, Riverpod",
+    "Operations     Grafana, Splunk, ServiceNow, Control-M",
     `${bold}${white}- Languages     :${reset} Java, Dart, Python, JavaScript, TypeScript, SQL`,
     `${bold}${white}- Web & Mobile  :${reset} Flutter & Dart, Next.js, React, Node.js, Express`,
     `${bold}${white}- IoT & Systems :${reset} Arduino, ESP32, Wearables, SIH 2023 Campus Safety`,
@@ -23,7 +24,7 @@ export async function GET() {
   const content = [
     drawBox('TECHNICAL KNOWLEDGE & CERTIFICATIONS', skillLines, 75, highlight),
     '',
-    `${dim}Run "curl -L lagaryan.click/cli" to see the rating matrix progress indicators.${reset}`
+    `${dim}Run "curl -L lagaryan.click/cli/projects" to explore the projects.${reset}`
   ].join('\n').split('\n');
 
   return terminalLinesResponse(content);

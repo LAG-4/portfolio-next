@@ -3,8 +3,6 @@ import { ArrowUpRight, ArrowRight } from "lucide-react";
 import { projectsData, type Project } from "@/lib/data";
 
 const summaries: Record<string, string> = {
-  learnai:
-    "Bite-sized AI lessons, a learning path, and daily updates. Built with Flutter, available on Android.",
   "hyd-cafe-finder":
     "A guide to Hyderabad’s cafés, with the details that matter: Wi-Fi, a place to work, and good offers.",
   "nailbar-by-kritika":
@@ -13,9 +11,10 @@ const summaries: Record<string, string> = {
     "A campus safety app connecting real-time alerts, IoT wearables, and location tracking.",
 };
 export const selectedProjects = [
+  "doer",
   "learnai",
-  "nailbar-by-kritika",
-  "hyd-cafe-finder",
+  "littlewish",
+  "liftmaxx",
   "shesafe",
 ].map((id) => projectsData.find((p) => p.id === id)!);
 
@@ -53,15 +52,16 @@ export function Experience() {
   return (
     <div className="experience-list">
       <div className="experience-row">
-        <span className="date">2026 — now</span>
+        <span className="date">Feb 2026 — now</span>
         <div>
           <h3>
             Systems Engineer <span>at Infosys</span>
           </h3>
           <p>
-            Monitoring IKEA’s web, app, and in-store systems with Grafana and
-            Splunk. Raising incident tickets and helping the right teams
-            respond.
+            I trained in mainframe technologies before joining the IKEA account
+            in August 2026. I monitor web, app and in-store systems in Grafana
+            and Splunk, check scheduled jobs in Control-M and escalate incidents
+            through ServiceNow.
           </p>
         </div>
       </div>
@@ -72,8 +72,8 @@ export function Experience() {
             Flutter Intern <span>at Persist Ventures</span>
           </h3>
           <p>
-            Worked on a production app serving 15,000+ devices, integrated
-            Django APIs, and improved client performance.
+            I built Flutter screens for NeighborGood, integrated Django REST
+            APIs and worked with the design team on the companion website.
           </p>
           <a
             className="quiet-link"
