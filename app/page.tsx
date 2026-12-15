@@ -43,7 +43,7 @@ export default function HomePage() {
             Say hello
             <ArrowUpRight size={14} />
           </a>
-          <a href="/resume.pdf?v=20261216" download="Aryan_Gupta_Resume.pdf">
+          <a href="/resume.pdf?v=20261216b" download="Aryan_Gupta_Resume.pdf">
             Résumé
             <ArrowUpRight size={14} />
           </a>

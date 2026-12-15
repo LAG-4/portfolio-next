@@ -59,7 +59,7 @@ export default async function RecruiterPage({ params }: Props) {
         </a>
         <a
           className="text-button"
-          href="/resume.pdf?v=20261216"
+          href="/resume.pdf?v=20261216b"
           download="Aryan_Gupta_Resume.pdf"
         >
           Download résumé
