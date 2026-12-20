@@ -454,6 +454,48 @@ h3 {
   padding: 4px 0;
   font-size: 14px;
 }
+.project-screenshots .screenshot-gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 18px 14px;
+  align-items: start;
+}
+.screenshot {
+  margin: 0;
+  justify-self: center;
+  width: 100%;
+  max-width: 230px;
+}
+.screenshot.landscape {
+  grid-column: 1 / -1;
+  max-width: none;
+}
+.screenshot img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: var(--muted);
+}
+.screenshot.portrait img {
+  aspect-ratio: 720 / 1564;
+  object-fit: cover;
+}
+.screenshot.landscape img {
+  aspect-ratio: 1600 / 1094;
+  object-fit: cover;
+}
+.screenshot figcaption {
+  font-size: 11px;
+  color: var(--muted-foreground);
+  margin-top: 8px;
+  line-height: 1.5;
+  text-align: center;
+}
+.screenshot.landscape figcaption {
+  text-align: left;
+}
 .tag-list {
   display: flex;
   flex-wrap: wrap;

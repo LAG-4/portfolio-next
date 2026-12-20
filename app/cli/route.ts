@@ -48,7 +48,7 @@ export async function GET() {
   const expBox = drawBox('EXPERIENCE', expLines, 75, primary);
 
   const skillLines = [
-    "AI tools    OpenCode, Claude Code, Codex, Gemini, LangChain",
+    "AI tools    OpenCode, Claude Code, Codex, Ardia, Rex, Gemini",
     "Web         TypeScript, React, Next.js, Node.js, Convex",
     "Mobile      Flutter, Dart, Riverpod, Firebase",
     "Systems     Python, SQL, Linux, Docker, GitHub Actions",

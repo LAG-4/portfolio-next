@@ -63,6 +63,22 @@ export default async function ProjectPage({ params }: Props) {
           )}
         </div>
       </header>
+      {project.screenshots && project.screenshots.length > 0 && (
+        <section className="detail-section project-screenshots">
+          <h2>Screenshots</h2>
+          <div className="screenshot-gallery">
+            {project.screenshots.map((shot) => (
+              <figure
+                key={shot.src}
+                className={`screenshot ${shot.orientation ?? "portrait"}`}
+              >
+                <img src={shot.src} alt={shot.alt} loading="lazy" decoding="async" />
+                {shot.caption && <figcaption>{shot.caption}</figcaption>}
+              </figure>
+            ))}
+          </div>
+        </section>
+      )}
       <section className="detail-section">
         <h2>About the project</h2>
         <p>{project.description}</p>

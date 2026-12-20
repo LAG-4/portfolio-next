@@ -6,7 +6,7 @@ export async function GET() {
   const { bold, reset, highlight, dim, white } = ansi;
 
   const skillLines = [
-    "AI tools       OpenCode, Claude Code, Codex, LangChain, Gemini",
+    "AI tools       OpenCode, Codex, Claude Code, Ardia, Rex, Gemini",
     "Data           SQL, Convex, Firebase, Riverpod",
     "Operations     Grafana, Splunk, ServiceNow, Control-M",
     `${bold}${white}- Languages     :${reset} Java, Dart, Python, JavaScript, TypeScript, SQL`,

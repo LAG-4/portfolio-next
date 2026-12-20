@@ -1,4 +1,12 @@
 
+/** Describes one screenshot shown in a project's detail page gallery. */
+export interface ProjectScreenshot {
+    src: string;
+    alt: string;
+    caption?: string;
+    orientation?: "portrait" | "landscape";
+}
+
 /** Describes one portfolio project shown on the homepage and project detail pages. */
 export interface Project {
     id: string;
@@ -7,6 +15,7 @@ export interface Project {
     description: string;
     metrics: string[];
     techStack: string[];
+    screenshots?: ProjectScreenshot[];
     recognition?: string;
     impactFocus?: string;
     liveLink?: string;
@@ -29,6 +38,14 @@ export const projectsData: Project[] = [
             "Added regression tests for startup, API routing and file editing permissions.",
         ],
         techStack: ["TypeScript", "Node.js", "React", "OpenCode"],
+        screenshots: [
+            {
+                src: "/images/projects/doer/hero.webp",
+                alt: "Doer desktop app showing a coding task in progress with a mobile companion view alongside it.",
+                caption: "The desktop app and its mobile view.",
+                orientation: "landscape",
+            },
+        ],
         recognition: "Independent fork of T3 Code",
         liveLink: "https://github.com/LAG-4/doer/releases",
         liveLabel: "Releases",
@@ -46,6 +63,26 @@ export const projectsData: Project[] = [
             "Built a library of 32 reusable prompts and a Firestore feed for AI updates.",
         ],
         techStack: ["Flutter", "Riverpod", "Firebase", "Dart", "Firestore"],
+        screenshots: [
+            {
+                src: "/images/projects/learnai/screen-1.webp",
+                alt: "LearnAI home screen showing a lesson in progress, time saved and lessons completed.",
+                caption: "A daily lesson at a glance.",
+                orientation: "portrait",
+            },
+            {
+                src: "/images/projects/learnai/screen-2.webp",
+                alt: "LearnAI personal AI plan listing work tasks and the lessons that cover them.",
+                caption: "A personal AI plan built around your week.",
+                orientation: "portrait",
+            },
+            {
+                src: "/images/projects/learnai/screen-3.webp",
+                alt: "LearnAI lesson screen with a bar chart example answering a spreadsheet question.",
+                caption: "Short lessons you can see.",
+                orientation: "portrait",
+            },
+        ],
         appStore: "https://apps.apple.com/in/app/id6843052353",
         liveLink: "https://play.google.com/store/apps/details?id=com.lagaryan.learnai",
         liveLabel: "Google Play",
@@ -62,6 +99,26 @@ export const projectsData: Project[] = [
             "Kept photo data out of routine text autosaves so typing doesn’t resend images.",
         ],
         techStack: ["Flutter", "Next.js", "Convex", "TypeScript", "Polar"],
+        screenshots: [
+            {
+                src: "/images/projects/littlewish/home.webp",
+                alt: "Littlewish home screen with a gift link banner and sample cards.",
+                caption: "Start a card or invitation from your phone.",
+                orientation: "portrait",
+            },
+            {
+                src: "/images/projects/littlewish/designs.webp",
+                alt: "Littlewish design gallery with love, birthday and festive card options.",
+                caption: "Find a design that feels like them.",
+                orientation: "portrait",
+            },
+            {
+                src: "/images/projects/littlewish/look.webp",
+                alt: "Littlewish editor on the Look step with a bouquet preview and flower choices.",
+                caption: "Pick their favourite flowers and look.",
+                orientation: "portrait",
+            },
+        ],
         appStore: "https://apps.apple.com/in/app/id6842538727",
         liveLink: "https://littlewish.online",
     },
@@ -77,6 +134,32 @@ export const projectsData: Project[] = [
             "Distributed beta builds through TestFlight and Google Play internal testing.",
         ],
         techStack: ["Flutter", "Dart", "In-app purchases"],
+        screenshots: [
+            {
+                src: "/images/projects/liftmaxx/workout.webp",
+                alt: "LiftMaxx workout screen showing a program day and exercise list.",
+                caption: "Training days built around your equipment.",
+                orientation: "portrait",
+            },
+            {
+                src: "/images/projects/liftmaxx/set-log.webp",
+                alt: "LiftMaxx set logging screen with weight, reps and RIR keypad.",
+                caption: "Log sets and effort as you train.",
+                orientation: "portrait",
+            },
+            {
+                src: "/images/projects/liftmaxx/levels.webp",
+                alt: "LiftMaxx weekly volume screen with muscle groups and set targets.",
+                caption: "Weekly volume by muscle group.",
+                orientation: "portrait",
+            },
+            {
+                src: "/images/projects/liftmaxx/summary.webp",
+                alt: "LiftMaxx workout summary with duration, volume, records and muscles worked.",
+                caption: "Records and volume from each session.",
+                orientation: "portrait",
+            },
+        ],
         recognition: "Beta",
         liveLink: "https://liftmaxx.lagaryan.click",
     },

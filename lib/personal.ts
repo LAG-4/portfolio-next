@@ -30,7 +30,7 @@ export interface PersonalNotes {
 }
 
 export const personalNotes: PersonalNotes = {
-  updated: "2026-12-16",
+  updated: "2026-12-21",
   building: [
     {
       name: "Doer",
@@ -56,26 +56,35 @@ export const personalNotes: PersonalNotes = {
   goalsYear: 2026,
   models: [
     {
-      name: "GPT-6.1 Sol",
-      note: "My daily driver in Codex. For my usage, it’s the best value on the $20 plan and the one I can realistically keep using for most of my work.",
-      url: "https://developers.openai.com/api/docs/models/gpt-6.1-sol",
+      name: "Claude Opus 5.5",
+      note: "My main coding model. Most of my long implementation runs and multi-file changes happen here.",
     },
     {
-      name: "GPT-6 Astra",
-      note: "I bring it in for tougher decisions. It eats through my usage pretty quickly, so I use it sparingly.",
+      name: "GPT-6.3 Astra",
+      note: "I bring it in for reviews, second opinions and tricky decisions. It goes through usage quickly, so I save it for the hard parts.",
     },
     {
-      name: "Muse Spark 1.3 Contributor",
-      note: "The model I use most with my OpenCode Go subscription.",
+      name: "GPT-6.2 Sol",
+      note: "My daily driver in Codex. Good value on the $20 plan and the one I use to finish implementation work.",
+      url: "https://developers.openai.com/api/docs/models/gpt-6.2-sol",
     },
     {
-      name: "Claude Haiku 5.5",
-      note: "In the rotation for a few tasks, especially design work.",
+      name: "DeepSeek V4 Pro",
+      note: "A cheap, capable option for larger jobs when I don’t need one of the heavier models.",
       url: "https://dev.opencode.ai/v2/docs/console/models/",
     },
     {
       name: "DeepSeek V4.1 Flash",
-      note: "A cheap option I reach for on some tasks. I’ve also found it more willing to attempt work that other models turn down.",
+      note: "For quick, low-cost tasks. I’ve also found it more willing to attempt work that other models turn down.",
+      url: "https://dev.opencode.ai/v2/docs/console/models/",
+    },
+    {
+      name: "Muse Spark 1.3 Contributor",
+      note: "What I reach for most with my OpenCode Go subscription.",
+    },
+    {
+      name: "Claude Haiku 5.5",
+      note: "In the rotation for smaller tasks, especially design work.",
       url: "https://dev.opencode.ai/v2/docs/console/models/",
     },
   ],
@@ -142,7 +151,7 @@ export const personalNotes: PersonalNotes = {
     {
       name: "OpenCode",
       category: "Tool",
-      note: "One of my coding tools. I use it with OpenCode Go, mostly with Muse Spark 1.3 Contributor.",
+      note: "One of my coding tools. I use it with OpenCode Go, mostly with Muse Spark 1.3 Contributor and the DeepSeek models.",
       url: "https://opencode.ai/",
     },
     {
@@ -150,6 +159,18 @@ export const personalNotes: PersonalNotes = {
       category: "Tool",
       note: "Loving this as an orchestrator UI for all my coding harnesses. Orchestrator V2 has been especially good.",
       url: "https://t3.codes/",
+    },
+    {
+      name: "Ardia",
+      category: "Tool",
+      note: "An open-source Chromium browser with Arc’s sidebar and uBlock Origin built in. No forced AI: the ardia CLI lets my own coding agents drive it with my real logins.",
+      url: "https://ardia.dev/",
+    },
+    {
+      name: "Rex",
+      category: "Tool",
+      note: "A terminal and multiplexer from the Ghostty team. Sessions keep running when I close the app, and I can pick them up from my phone or another machine.",
+      url: "https://superlogical.com/rex",
     },
   ],
 };

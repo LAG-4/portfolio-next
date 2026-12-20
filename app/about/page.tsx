@@ -39,6 +39,11 @@ export default function AboutPage() {
           I use Firebase and Convex for app data, GitHub Actions for tests
           and Docker on my Linux homelab.
         </p>
+        <p className="tools-copy">
+          For coding agents I mostly work in Claude Code, Codex and OpenCode,
+          orchestrated from T3 Code. I use Ardia to let agents drive a real
+          browser and Rex for long-running terminal sessions.
+        </p>
       </section>
       <section className="home-section" id="education">
         <SectionHeading title="Education & a highlight" />
