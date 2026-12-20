@@ -70,7 +70,11 @@ export default async function ProjectPage({ params }: Props) {
             {project.screenshots.map((shot) => (
               <figure
                 key={shot.src}
-                className={`screenshot ${shot.orientation ?? "portrait"}`}
+                className={`screenshot ${
+                  shot.orientation === "landscape"
+                    ? "screenshot-landscape"
+                    : "screenshot-portrait"
+                }`}
               >
                 <img src={shot.src} alt={shot.alt} loading="lazy" decoding="async" />
                 {shot.caption && <figcaption>{shot.caption}</figcaption>}
