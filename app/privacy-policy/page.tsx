@@ -9,19 +9,19 @@ export default function PrivacyPolicyPage() {
       <header className="page-heading">
         <span className="eyebrow">LearnAI</span>
         <h1>Privacy policy.</h1>
-          <p>Last updated December 6, 2026</p>
+          <p>Last updated December 23, 2026</p>
       </header>
       <div className="prose">
         <p>
           This policy covers the mobile app <strong>LearnAI: AI Course for Work</strong> (“LearnAI”, “the app”) on
           iPhone, iPad and Android, made by Aryan Gupta (“I”, “me”). The short version: there are no accounts, no ads
-          or ad tracking. Your learning progress stays on your phone. RevenueCat handles purchase verification and
-          purchase analytics.
+          and no ad tracking. Your name, answers and progress are saved on your phone. RevenueCat handles purchases.
+          The app counts which features get used, without your name or what you write, and you can turn that off.
         </p>
 
         <div>
           <h2>1. What stays on your device</h2>
-          <p>Everything you enter or earn in the app is saved only on your device:</p>
+          <p>What you enter or earn in the app is saved on your device, not on a server of mine:</p>
           <ul>
             <li>
               the name you type in, your job role, the tasks and goals you pick, and your AI plan. Your name is also
@@ -80,18 +80,80 @@ export default function PrivacyPolicyPage() {
           </p>
         </div>
 
+        <div id="counts">
+          <h2>3a. Usage counts</h2>
+          <p>
+            Counting shows me which parts of the app people use, what works and what breaks. What happens depends on
+            your version, shown at the bottom of Profile:
+          </p>
+          <ul>
+            <li>
+              <strong>2.1.1 and later:</strong> counts go to{" "}
+              <a href="https://posthog.com/privacy" target="_blank" rel="noopener noreferrer">
+                PostHog
+              </a>
+              , a counting service that stores them for me in the United States. Counting is on unless you turn it
+              off, and it starts only after the app has shown you a sentence about it with a switch beside it. In the
+              EU and EEA, the UK, Switzerland, Canada, Brazil, South Korea, Turkey, China, Vietnam, Indonesia and South
+              Africa the app asks you first, and nothing is counted unless you choose Allow. To know which applies, the
+              app looks at your phone’s region setting and time zone, not your location.
+            </li>
+            <li>
+              <strong>2.1.0:</strong> counting is off unless you turned on Share usage counts. If you did, the app
+              sends the name of the action and “iOS” or “Android” to a counter I run on Cloudflare, which keeps only
+              daily totals.
+            </li>
+            <li>
+              <strong>2.0.0 and earlier:</strong> nothing is counted.
+            </li>
+          </ul>
+          <p>What 2.1.1 and later count:</p>
+          <ul>
+            <li>
+              screens opened, setup steps reached, features seen and used, lessons started, left and finished, whether
+              a quick-check answer was right, streak length, and whether Discover loaded;
+            </li>
+            <li>
+              which offer and plan were shown, whether a purchase or restore worked, and the reason if it didn’t, but
+              never the price or your payment details;
+            </li>
+            <li>errors: the type of error and where in the app’s code it happened, not its message;</li>
+            <li>
+              with each of these: the time, app version, system version, phone or tablet, language, the country in your
+              phone’s region setting, whether you have Pro, and a random ID made on your phone for counting only.
+            </li>
+          </ul>
+          <p>
+            Never counted: your name, your job, the tasks and goals you picked in setup, anything you type, your
+            prompts, your email address, your location or an advertising ID. The random ID isn’t connected to your
+            name, your purchases or other apps. Your IP address is used to deliver the counts and is not stored with
+            them. I don’t sell counts, use them for ads, or let anyone else use them for their own purposes.
+          </p>
+          <p>
+            To turn counting off, open Profile and switch off Share usage counts. The app stops at once and deletes the
+            random ID and any counts still waiting on your phone. Your choice stays after updates, and the app works the
+            same either way. PostHog keeps counts it has already received for up to 7 years.
+          </p>
+          <p>
+            <strong>The LearnAI website</strong> (learnai-app-621.netlify.app) counts visits and store-button clicks
+            by broad source, also with PostHog. It uses no cookies. PostHog turns your IP address, browser type and the
+            site’s name into a code that changes every day, and doesn’t keep the address itself. It respects Do Not
+            Track and Global Privacy Control, and you can{" "}
+            <a href="https://learnai-app-621.netlify.app/#counts">turn it off on that site</a>. Store links carry a
+            campaign label, so Apple and Google can report totals.
+          </p>
+        </div>
+
         <div>
           <h2>4. What LearnAI does not do</h2>
           <ul>
             <li>No sign-up or account.</li>
             <li>No advertising and no ad tracking.</li>
-            <li>No lesson-usage analytics or crash-reporting tools.</li>
             <li>No selling or sharing of personal data.</li>
             <li>No access to your contacts, photos, camera, microphone or location.</li>
           </ul>
           <p>
-            If any of this changes (for example, adding crash reports), this page will be updated before the app
-            update ships.
+            If any of this changes, this page will be updated before the app update ships.
           </p>
         </div>
 
@@ -106,8 +168,11 @@ export default function PrivacyPolicyPage() {
         <div>
           <h2>6. Children</h2>
           <p>
-            LearnAI is made for adults learning to use AI at work. It is not directed at children under 13, and I do
-            not knowingly collect personal data from children.
+            LearnAI is for people aged 13 and over who want to use AI at work. It is not for children under 13, and I
+            do not knowingly collect personal data from them. The app doesn’t ask your age, so usage counts can include
+            people aged 13 to 17. Where the app asks before counting, it asks anyone under 18 to choose No thanks. If
+            you think a child under 13 has used the app or sent me personal data, email me and I will delete what I can
+            find.
           </p>
         </div>
 
@@ -116,8 +181,10 @@ export default function PrivacyPolicyPage() {
           <p>
             You can delete your progress at any time by deleting the app. You can cancel a subscription in your Apple
             ID or Google Play settings. Depending on where you live (for example under India’s DPDP Act, the GDPR, or
-            US state laws), you may have rights to access or delete data held about you. For the purchase data held by
-            RevenueCat, email me and I will arrange its deletion.
+            US state laws), you may have rights to access or delete data held about you, to object to its use, or to
+            withdraw a yes you gave. For the purchase data held by RevenueCat, email me and I will arrange its deletion.
+            Usage counts carry only a random ID that I can’t match to you, so the way to stop them is the switch in
+            Profile.
           </p>
         </div>
 
@@ -125,7 +192,7 @@ export default function PrivacyPolicyPage() {
           <h2>8. Changes</h2>
           <p>
             If this policy changes, the new version will be posted on this page with a new date. This version is
-            effective from December 6, 2026.
+            effective from December 23, 2026.
           </p>
         </div>
 

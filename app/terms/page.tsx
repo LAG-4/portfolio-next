@@ -9,7 +9,7 @@ export default function TermsPage() {
       <header className="page-heading">
         <span className="eyebrow">LearnAI</span>
         <h1>Terms of use.</h1>
-        <p>Last updated December 5, 2026</p>
+        <p>Last updated December 23, 2026</p>
       </header>
       <div className="prose">
         <p>
@@ -33,6 +33,7 @@ export default function TermsPage() {
             and the certificate of completion need LearnAI Pro. The certificate shows that you finished the lessons in
             the app; it is not an accredited qualification.
           </p>
+          <p>LearnAI is for people aged 13 and over. It is not for children under 13.</p>
         </div>
 
         <div>
