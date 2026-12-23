@@ -16,7 +16,8 @@ export default function PrivacyPolicyPage() {
           This policy covers the mobile app <strong>LearnAI: AI Course for Work</strong> (“LearnAI”, “the app”) on
           iPhone, iPad and Android, made by Aryan Gupta (“I”, “me”). The short version: there are no accounts, no ads
           and no ad tracking. Your name, answers and progress are saved on your phone. RevenueCat handles purchases.
-          The app counts which features get used, without your name or what you write, and you can turn that off.
+          Version 2.1.1 and later counts which features get used, without your name or what you write, and you can turn
+          that off. Section 3a says what each version does.
         </p>
 
         <div>
@@ -95,13 +96,14 @@ export default function PrivacyPolicyPage() {
               , a counting service that stores them for me in the United States. Counting is on unless you turn it
               off, and it starts only after the app has shown you a sentence about it with a switch beside it. In the
               EU and EEA, the UK, Switzerland, Canada, Brazil, South Korea, Turkey, China, Vietnam, Indonesia and South
-              Africa the app asks you first, and nothing is counted unless you choose Allow. To know which applies, the
-              app looks at your phone’s region setting and time zone, not your location.
+              Africa the app asks you first, and nothing is counted unless you choose Allow or turn on Share usage counts
+              in Profile yourself. To know which applies, the app looks at your phone’s region setting and time zone, not
+              your location.
             </li>
             <li>
               <strong>2.1.0:</strong> counting is off unless you turned on Share usage counts. If you did, the app
               sends the name of the action and “iOS” or “Android” to a counter I run on Cloudflare, which keeps only
-              daily totals.
+              daily totals. On iPhone and iPad it sends them only from copies installed from the App Store.
             </li>
             <li>
               <strong>2.0.0 and earlier:</strong> nothing is counted.
@@ -114,8 +116,8 @@ export default function PrivacyPolicyPage() {
               a quick-check answer was right, streak length, and whether Discover loaded;
             </li>
             <li>
-              which offer and plan were shown, whether a purchase or restore worked, and the reason if it didn’t, but
-              never the price or your payment details;
+              which offer and plan were shown, whether a purchase or restore worked (and whether it began a free trial),
+              and the reason if it didn’t, but never the price, your receipt or your payment details;
             </li>
             <li>errors: the type of error and where in the app’s code it happened, not its message;</li>
             <li>
@@ -125,9 +127,11 @@ export default function PrivacyPolicyPage() {
           </ul>
           <p>
             Never counted: your name, your job, the tasks and goals you picked in setup, anything you type, your
-            prompts, your email address, your location or an advertising ID. The random ID isn’t connected to your
-            name, your purchases or other apps. Your IP address is used to deliver the counts and is not stored with
-            them. I don’t sell counts, use them for ads, or let anyone else use them for their own purposes.
+            prompts, your email address, your location or an advertising ID. The random ID ties one phone’s counts
+            together, including that a purchase was made. It isn’t connected to your name, to other apps, or to the ID,
+            receipts and payments that RevenueCat, Apple or Google hold for that purchase. Your IP address is used to
+            deliver the counts and is not stored with them. I don’t sell counts, use them for ads, or let anyone else use
+            them for their own purposes.
           </p>
           <p>
             To turn counting off, open Profile and switch off Share usage counts. The app stops at once and deletes the
@@ -139,8 +143,8 @@ export default function PrivacyPolicyPage() {
             by broad source, also with PostHog. It uses no cookies. PostHog turns your IP address, browser type and the
             site’s name into a code that changes every day, and doesn’t keep the address itself. It respects Do Not
             Track and Global Privacy Control, and you can{" "}
-            <a href="https://learnai-app-621.netlify.app/#counts">turn it off on that site</a>. Store links carry a
-            campaign label, so Apple and Google can report totals.
+            <a href="https://learnai-app-621.netlify.app/#counts">turn it off on that site</a>. While
+            counting is on, store links carry a campaign label, so Apple and Google can report totals.
           </p>
         </div>
 
