@@ -97,8 +97,8 @@ export default function PrivacyPolicyPage() {
               off, and it starts only after the app has shown you a sentence about it with a switch beside it. In the
               EU and EEA, the UK, Switzerland, Canada, Brazil, South Korea, Turkey, China, Vietnam, Indonesia and South
               Africa the app asks you first, and nothing is counted unless you choose Allow or turn on Share usage counts
-              in Profile yourself. To know which applies, the app looks at your phone’s region setting and time zone, not
-              your location.
+              yourself. To know which applies, the app looks at your phone’s region setting and time zone, not your
+              location.
             </li>
             <li>
               <strong>2.1.0:</strong> counting is off unless you turned on Share usage counts. If you did, the app
