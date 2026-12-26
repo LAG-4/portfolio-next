@@ -9,7 +9,7 @@ export default function PrivacyPolicyPage() {
       <header className="page-heading">
         <span className="eyebrow">LearnAI</span>
         <h1>Privacy policy.</h1>
-          <p>Last updated December 6, 2026</p>
+          <p>Last updated December 21, 2026</p>
       </header>
       <div className="prose">
         <p>
@@ -81,11 +81,28 @@ export default function PrivacyPolicyPage() {
         </div>
 
         <div>
+          <h2>3a. Optional usage counts</h2>
+          <p>
+            In versions with Share usage counts you can opt in during setup or in Profile. LearnAI sends
+            action names and platform to our Cloudflare service for daily totals of launches, plan creation,
+            lesson starts and completions, Pro and audit screens, purchase attempts and outcomes, restores
+            and unavailable plans. No name, job, prompt, answer, lesson content, purchase reference or
+            installation ID is included. Turn this off in Profile at any time.
+          </p>
+          <p>
+            The course website counts views and store clicks by broad referral source and campaign.
+            It uses no visitor identifiers and respects Do Not Track and Global Privacy Control.
+            Network providers process IP addresses to deliver requests and limit abuse.
+            Store links carry campaign labels for aggregate store reports.
+          </p>
+        </div>
+
+        <div>
           <h2>4. What LearnAI does not do</h2>
           <ul>
             <li>No sign-up or account.</li>
             <li>No advertising and no ad tracking.</li>
-            <li>No lesson-usage analytics or crash-reporting tools.</li>
+            <li>No automatic lesson reporting or crash-reporting tools.</li>
             <li>No selling or sharing of personal data.</li>
             <li>No access to your contacts, photos, camera, microphone or location.</li>
           </ul>
@@ -125,7 +142,7 @@ export default function PrivacyPolicyPage() {
           <h2>8. Changes</h2>
           <p>
             If this policy changes, the new version will be posted on this page with a new date. This version is
-            effective from December 6, 2026.
+            effective from December 21, 2026.
           </p>
         </div>
 

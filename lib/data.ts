@@ -46,8 +46,8 @@ export const projectsData: Project[] = [
             "Built a library of 32 reusable prompts and a Firestore feed for AI updates.",
         ],
         techStack: ["Flutter", "Riverpod", "Firebase", "Dart", "Firestore"],
-        appStore: "https://apps.apple.com/in/app/id6843052353",
-        liveLink: "https://play.google.com/store/apps/details?id=com.lagaryan.learnai",
+        appStore: "https://apps.apple.com/app/apple-store/id6843052353?pt=129904547&ct=portfolio&mt=8",
+        liveLink: "https://play.google.com/store/apps/details?id=com.lagaryan.learnai&referrer=utm_source%3Dportfolio%26utm_campaign%3Dwebsite",
         liveLabel: "Google Play",
     },
     {
@@ -62,8 +62,8 @@ export const projectsData: Project[] = [
             "Kept photo data out of routine text autosaves so typing doesn’t resend images.",
         ],
         techStack: ["Flutter", "Next.js", "Convex", "TypeScript", "Polar"],
-        appStore: "https://apps.apple.com/in/app/id6842538727",
-        liveLink: "https://littlewish.online",
+        appStore: "https://apps.apple.com/app/apple-store/id6842538727?pt=129904547&ct=portfolio&mt=8",
+        liveLink: "https://littlewish.online/?utm_source=portfolio",
     },
     {
         id: "liftmaxx",
